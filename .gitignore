@@ -1,0 +1,42 @@
+# ---- KiCad: backups, autosaves, locks, per-user state
+*-backups/
+_autosave-*
+*.autosave
+\#auto_saved_files\#
+*.lck
+~*.lck
+*-bak
+*.bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.kicad_prl
+fp-info-cache
+*-cache.lib
+*.cache
+
+# ---- Freerouting round-trip files (regenerate from the board)
+*.dsn
+*.ses
+*.rules
+pcb/*.bin
+
+# ---- Renders: keep the scripts, case STLs and email-size JPEGs;
+#      the Blender scenes, GLB export and 16-bit full-size PNGs are large and regenerable
+*.blend
+*.blend1
+renders/board.glb
+renders/*.png
+renders/*_draft.mp4
+
+# ---- Generated deliverables (e.g. the schematic zip for colleagues); fab zips in pcb/GERBERS stay tracked
+/*.zip
+
+# ---- OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/
+__pycache__/
