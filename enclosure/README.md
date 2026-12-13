@@ -7,6 +7,28 @@ OpenSCAD source in
 
 ![Case overview](cartridge_views.png)
 
+For the canonical build with LEDs at the label end, use all seven files in [bent-leds](bent-leds/). The files in this directory are for the alternate build with LEDs through the front face. Both versions use the same light guide.
+
+## BOOTSEL and status light
+
+The larger hole in the back is for BOOTSEL. With the case closed, a straight,
+blunt, nonconductive tip can reach the switch. The smaller flush circle beside
+it is the Pico W status LED light guide. The micro-USB opening is on the side.
+
+Load `bottom_main`, `bottom_lightguide` and `bottom_namelabel` together,
+keeping their shared coordinates. Assign transparent PLA to the guide and print it
+solid with the bottom shell. Its 3.2 mm outer face sits on the build plate.
+The shoulder widens to 4.4 mm inside the roof, then the 2.4 mm stem runs toward
+the LED. The nominal gap above the LED is 0.815 mm. The guide and shell share a
+boundary for multi-material printing. There is no press-fit allowance.
+
+The reference board uses the KiCad Pico W footprint centred at (52.0475, 29.704) mm.
+The 4 mm BOOTSEL opening and light guide are centred at (23.0425, 37.576) and
+(30.2425, 39.776) mm in the assembled case frame. To check fit and brightness
+before a full print, include `bottom_lightguide` with `test_bottom` and use the
+`test_top` piece. The dimensions have been checked in CAD. Printed tolerances
+and light transmission still need a physical test.
+
 ## Parts
 
 All files share one coordinate frame, so a slicer lines up the colour parts of each shell
@@ -19,6 +41,7 @@ automatically. Load each shell's files together as one multi-part object.
 | `p2000t-m2009-top_label_cartridge.stl` | top | white |
 | `p2000t-m2009-top_namelabel.stl` | top | white |
 | `p2000t-m2009-bottom_main.stl` | bottom | black |
+| `p2000t-m2009-bottom_lightguide.stl` | bottom | transparent PLA |
 | `p2000t-m2009-bottom_namelabel.stl` | bottom | white |
 
 Both shells are already laid out for printing: outer face down on the bed, with 0.3 mm "mouse
@@ -39,7 +62,7 @@ hole and a corner pin.
 - An opening in the side wall for a micro-USB cable to the Pico W, and a hole in the bottom over
   the BOOTSEL button (press it with a pen), so the firmware can be updated with the case closed
 
-## Variant: LEDs on bent leads (`bent-leds/`)
+## LEDs on bent leads (`bent-leds/`)
 
 The same case for LEDs mounted with their leads bent 90° towards the label end, so the LEDs
 point up out of the cartridge when it sits in the P2000T. Seen from above, they sit centred in

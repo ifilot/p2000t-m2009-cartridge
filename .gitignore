@@ -1,37 +1,35 @@
-# ---- KiCad: backups, autosaves, locks, per-user state
+# KiCad backups, autosaves, locks and per-user state
 *-backups/
 _autosave-*
 *.autosave
 \#auto_saved_files\#
 *.lck
-~*.lck
 *-bak
 *.bak
 *.kicad_sch-bak
 *.kicad_pcb-bak
 *.kicad_prl
 fp-info-cache
-*-cache.lib
 *.cache
 
-# ---- Freerouting round-trip files (regenerate from the board)
+# Freerouting round-trip files
 *.dsn
 *.ses
 *.rules
-pcb/*.bin
 
-# ---- Renders: keep the scripts, case STLs and email-size JPEGs;
-#      the Blender scenes, GLB export and 16-bit full-size PNGs are large and regenerable
-*.blend
-*.blend1
-renders/board.glb
-renders/*.png
-renders/*_draft.mp4
+# Local PCB exports and firmware downloads
+/pcb/GERBERS/
+/pcb/p2000t-m2009-cartridge.pdf
+/pcb/p2000t-m2009-cartridge.svg
+*.bin
+*.uf2
 
-# ---- Generated deliverables (e.g. the schematic zip for colleagues); fab zips in pcb/GERBERS stay tracked
+# Local render workspaces and packaged deliverables
+/.render/
+/renders/
 /*.zip
 
-# ---- OS / editor clutter
+# OS and editor files
 .DS_Store
 Thumbs.db
 desktop.ini
