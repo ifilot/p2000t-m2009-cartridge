@@ -27,3 +27,11 @@ Open the [KiCad project](pcb/p2000t-m2009-cartridge.kicad_pro) in KiCad 10. The 
 ## Enclosure
 
 The canonical build uses the [bent-LED enclosure](enclosure/bent-leds/), with both LEDs at the label end. The [front-facing LED enclosure](enclosure/) is an alternate build. The [enclosure guide](enclosure/README.md) lists the STL parts, printing instructions, and assembly hardware. The printable STLs were generated from the OpenSCAD case project at [ifilot/p2000t-cartridges-openscad](https://github.com/ifilot/p2000t-cartridges-openscad).
+
+### Micro-USB opening
+
+The 12.5 × 8.5 mm side opening is centred on the Pico W’s micro-USB receptacle. The receptacle face sits 10.7 mm behind the outer side wall in CAD.
+
+<p align="center">
+  <a href="docs/images/m2009-usb-port-clearance.png"><img src="docs/images/m2009-usb-port-clearance.png" width="420" alt="Close-up of the Pico W micro-USB receptacle through the bent-LED cartridge’s side opening"></a>
+</p>

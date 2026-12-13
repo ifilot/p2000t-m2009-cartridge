@@ -13,7 +13,9 @@ For the canonical build with LEDs at the label end, use all seven files in [bent
 
 The larger hole in the back is for BOOTSEL. With the case closed, a straight,
 blunt, nonconductive tip can reach the switch. The smaller flush circle beside
-it is the Pico W status LED light guide. The micro-USB opening is on the side.
+it is the Pico W status LED light guide. The 12.5 × 8.5 mm side opening is
+centred on the Pico W's micro-USB port. In CAD, the port face sits 10.7 mm
+behind the outer side wall. [USB port close-up](../docs/images/m2009-usb-port-clearance.png)
 
 Load `bottom_main`, `bottom_lightguide` and `bottom_namelabel` together,
 keeping their shared coordinates. Assign transparent PLA to the guide and print it
